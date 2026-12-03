@@ -4,15 +4,15 @@
 
 聚合 AI 辅助逆向工程、clean-room 重写和闭源 AI API 逆向项目。每日自动搜索新项目，按明确规则分类收录，并同步 Star、语言、License 和最近代码推送时间；无法确认的项目进入候选列表。
 
-![项目数](https://img.shields.io/badge/项目数-35-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-03%2014:31%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
+![项目数](https://img.shields.io/badge/项目数-39-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-03%2014:43%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
 
 **GitHub 仓库**：[qqxhb/awesome-ai-rewrite](https://github.com/qqxhb/awesome-ai-rewrite)
 
 ## 📊 数据概览
 
-- 📦 收录项目：**35**
+- 📦 收录项目：**39**
 - ⭐ 累计 Stars：**1.2M**
-- 🔠 主流语言：Rust (12), Python (11), TypeScript (6), Go (3), Java (2)
+- 🔠 主流语言：Rust (13), Python (12), TypeScript (6), Go (3), Java (2)
 - 🕒 表格时间为最近代码推送时间（UTC）；已归档项目单独标注。
 
 ## 🔥 热门 TOP 10（按 Stars）
@@ -34,7 +34,7 @@
 
 - [🎨 创意设计工具](#category-creative)（10）
 - [🤖 AI Agent / 编码助手逆向](#category-agent)（3）
-- [🔧 AI 辅助逆向工程](#category-re-tooling)（7）
+- [🔧 AI 辅助逆向工程](#category-re-tooling)（11）
 - [🧬 通用复制/克隆框架](#category-replication)（4）
 - [🔓 闭源 AI API 逆向](#category-api-reverse)（10）
 - [🎵 音频/音乐生成逆向](#category-audio-gen)（1）
@@ -80,7 +80,7 @@
 
 > 以 AI / LLM / MCP 辅助软件逆向工程的工具；不收录通用安全资源合集。
 
-共 **7** 个项目。
+共 **11** 个项目。
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
@@ -91,6 +91,10 @@
 | [`lkimuk/ReArk`](https://github.com/lkimuk/ReArk) | AI 辅助逆向工程 | An intelligent reverse engineering and AI-assisted analysis tool for HarmonyOS NEXT (HAP/APP/ABC), Android (APK/AAB), iOS (IPA), and native… | 1.0k | C++ | Apache-2.0 | 2026-10-28 |
 | [`symgraph/IDAssist`](https://github.com/symgraph/IDAssist) | AI 辅助逆向工程 | AI-Powered Reverse Engineering Plugin for IDA Pro | 916 | Python | MIT | 2026-09-20 |
 | [`weirdmachine64/GhidraGPT`](https://github.com/weirdmachine64/GhidraGPT) | AI 辅助逆向工程 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | 851 | Java | Apache-2.0 | 2026-07-22 |
+| [`index-login/MobileRE-Skill`](https://github.com/index-login/MobileRE-Skill) | AI 辅助逆向工程 | AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering. | 304 | JavaScript | MIT | 2026-11-08 |
+| [`akiselev/ghidra-cli`](https://github.com/akiselev/ghidra-cli) | AI 辅助逆向工程 | Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and structured JSON output for AI agents like… | 271 | Rust | GPL-3.0 | 2026-10-18 |
+| [`haiou-666/Haiou-workshop`](https://github.com/haiou-666/Haiou-workshop) | AI 辅助逆向工程 | 海鸥工坊（Haiou Workshop）｜面向逆向工程、授权渗透测试与安全研发的 AI 专业工作台。内置rea逆向流程，融合 Codex、Claude Code 与 DeepSeek Harness，整合专业技能库、REA 分析能力及按需工具链，辅助开展二进制分析、Web/AP… | 256 | - | MIT | 2026-10-25 |
+| [`sjkim1127/Reversecore_MCP`](https://github.com/sjkim1127/Reversecore_MCP) | AI 辅助逆向工程 | A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware analysis, forensics, vulnerability re… | 226 | Python | MIT | 2026-12-03 |
 
 <a id="category-replication"></a>
 

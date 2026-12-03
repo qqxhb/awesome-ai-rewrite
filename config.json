@@ -228,6 +228,26 @@
       "full_name": "PawanOsman/GoogleBard",
       "category": "api-reverse",
       "target": "闭源 AI API"
+    },
+    {
+      "full_name": "index-login/MobileRE-Skill",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "akiselev/ghidra-cli",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "haiou-666/Haiou-workshop",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "sjkim1127/Reversecore_MCP",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
     }
   ],
   "settings": {

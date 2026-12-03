@@ -1,6 +1,21 @@
 name: Auto Update Index
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - config.json
+      - update.py
+      - tests/**
+      - .github/workflows/update.yml
+  pull_request:
+    paths:
+      - config.json
+      - projects.json
+      - candidates.json
+      - update.py
+      - tests/**
+      - .github/workflows/update.yml
   schedule:
     # 每天 UTC 00:00 自动更新（北京时间 08:00）
     - cron: "0 0 * * *"
@@ -8,14 +23,36 @@ on:
     # 支持手动触发
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: index-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  update:
+  validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 update.py --check
+      - run: python3 -m unittest discover -s tests -v
+
+  update:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -25,13 +62,13 @@ jobs:
       - name: Run update script
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 update.py
+        run: python3 update.py --auto-add
 
       - name: Commit and push if changed
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add config.json projects.json candidates.json README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

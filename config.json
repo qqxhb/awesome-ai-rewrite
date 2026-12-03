@@ -3,7 +3,7 @@
     "name": "Awesome AI Rewrite",
     "slug": "awesome-ai-rewrite",
     "tagline": "聚合全网 AI 逆向 / clean-room 重写的开源项目，一个索引，跟进行业最新动态。",
-    "description": "最近 AI 逆向重写（clean-room reimplementation）爆火，从 Adobe 全家桶到 Claude Code、再到 REA 这类通用逆向框架。本仓库只做一件事：**聚合索引**这些开源项目，自动拉取最新 star / 语言 / 更新时间，按分类呈现，让你一眼看到行业在重写什么。",
+    "description": "聚合 AI 辅助逆向工程、clean-room 重写和闭源 AI API 逆向项目。每日自动搜索新项目，按明确规则分类收录，并同步 Star、语言、License 和最近代码推送时间；无法确认的项目进入候选列表。",
     "github_repo": "qqxhb/awesome-ai-rewrite"
   },
   "categories": {
@@ -20,7 +20,7 @@
     "re-tooling": {
       "name": "🔧 AI 辅助逆向工程",
       "icon": "🔧",
-      "description": "把 AI / LLM / MCP 接入逆向工作流的工具与框架。"
+      "description": "以 AI / LLM / MCP 辅助软件逆向工程的工具；不收录通用安全资源合集。"
     },
     "replication": {
       "name": "🧬 通用复制/克隆框架",
@@ -54,35 +54,181 @@
     }
   },
   "repos": [
-    { "full_name": "storytold/photocraft", "category": "creative", "target": "Adobe Photoshop" },
-    { "full_name": "storytold/vectorcraft", "category": "creative", "target": "Adobe Illustrator" },
-    { "full_name": "storytold/filmcraft", "category": "creative", "target": "Adobe Premiere Pro" },
-    { "full_name": "storytold/lightcraft", "category": "creative", "target": "Adobe Lightroom" },
-    { "full_name": "storytold/effectcraft", "category": "creative", "target": "Adobe After Effects" },
-    { "full_name": "storytold/designcraft", "category": "creative", "target": "Adobe InDesign" },
-    { "full_name": "storytold/pdfcraft", "category": "creative", "target": "Adobe Acrobat" },
-    { "full_name": "storytold/wordcraft", "category": "creative", "target": "Microsoft Word" },
-    { "full_name": "storytold/deckcraft", "category": "creative", "target": "Microsoft PowerPoint" },
-    { "full_name": "storytold/soundcraft", "category": "creative", "target": "Avid Pro Tools" },
-
-    { "full_name": "morluto/rea", "category": "replication", "target": "通用逆向框架 (REA)" },
-
-    { "full_name": "openclaw/openclaw", "category": "agent", "target": "Claude Code / AI Gateway" },
-    { "full_name": "Enderfga/claw-orchestrator", "category": "agent", "target": "Claude Code / 多 Agent 编排" },
-    { "full_name": "alejandrobalderas/claude-code-from-source", "category": "agent", "target": "Claude Code 架构逆向" },
-    { "full_name": "Jakeschincariol/replica-skill", "category": "replication", "target": "任意应用 clean-room 克隆" },
-    { "full_name": "Integuru-AI/Integuru", "category": "replication", "target": "逆向构建任意 API 集成" },
-    { "full_name": "kalil0321/reverse-api-engineer", "category": "replication", "target": "网站逆向成 API" },
-
-    { "full_name": "mrexodia/ida-pro-mcp", "category": "re-tooling", "target": "IDA Pro + AI MCP" },
-    { "full_name": "bethington/ghidra-mcp", "category": "re-tooling", "target": "Ghidra + AI MCP" },
-
-    { "full_name": "acheong08/EdgeGPT", "category": "api-reverse", "target": "Bing Chat" },
-    { "full_name": "HanaokaYuzu/Gemini-API", "category": "api-reverse", "target": "Google Gemini" },
-    { "full_name": "0x676e67/ninja", "category": "api-reverse", "target": "ChatGPT 代理" },
-    { "full_name": "sums001/Windows-Copilot-API", "category": "api-reverse", "target": "Windows Copilot" },
-    { "full_name": "yihong0618/SunoSongsCreator", "category": "api-reverse", "target": "Suno 音乐" },
-    { "full_name": "Strvm/meta-ai-api", "category": "api-reverse", "target": "Meta AI" }
+    {
+      "full_name": "storytold/photocraft",
+      "category": "creative",
+      "target": "Adobe Photoshop"
+    },
+    {
+      "full_name": "storytold/vectorcraft",
+      "category": "creative",
+      "target": "Adobe Illustrator"
+    },
+    {
+      "full_name": "storytold/filmcraft",
+      "category": "creative",
+      "target": "Adobe Premiere Pro"
+    },
+    {
+      "full_name": "storytold/lightcraft",
+      "category": "creative",
+      "target": "Adobe Lightroom"
+    },
+    {
+      "full_name": "storytold/effectcraft",
+      "category": "creative",
+      "target": "Adobe After Effects"
+    },
+    {
+      "full_name": "storytold/designcraft",
+      "category": "creative",
+      "target": "Adobe InDesign"
+    },
+    {
+      "full_name": "storytold/pdfcraft",
+      "category": "creative",
+      "target": "Adobe Acrobat"
+    },
+    {
+      "full_name": "storytold/wordcraft",
+      "category": "creative",
+      "target": "Microsoft Word"
+    },
+    {
+      "full_name": "storytold/deckcraft",
+      "category": "creative",
+      "target": "Microsoft PowerPoint"
+    },
+    {
+      "full_name": "storytold/soundcraft",
+      "category": "creative",
+      "target": "Avid Pro Tools"
+    },
+    {
+      "full_name": "morluto/rea",
+      "category": "replication",
+      "target": "通用逆向框架 (REA)"
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "category": "agent",
+      "target": "Claude Code / AI Gateway"
+    },
+    {
+      "full_name": "Enderfga/claw-orchestrator",
+      "category": "agent",
+      "target": "Claude Code / 多 Agent 编排"
+    },
+    {
+      "full_name": "alejandrobalderas/claude-code-from-source",
+      "category": "agent",
+      "target": "Claude Code 架构逆向"
+    },
+    {
+      "full_name": "Jakeschincariol/replica-skill",
+      "category": "replication",
+      "target": "任意应用 clean-room 克隆"
+    },
+    {
+      "full_name": "Integuru-AI/Integuru",
+      "category": "replication",
+      "target": "逆向构建任意 API 集成"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "category": "replication",
+      "target": "网站逆向成 API"
+    },
+    {
+      "full_name": "mrexodia/ida-pro-mcp",
+      "category": "re-tooling",
+      "target": "IDA Pro + AI MCP"
+    },
+    {
+      "full_name": "bethington/ghidra-mcp",
+      "category": "re-tooling",
+      "target": "Ghidra + AI MCP"
+    },
+    {
+      "full_name": "acheong08/EdgeGPT",
+      "category": "api-reverse",
+      "target": "Bing Chat"
+    },
+    {
+      "full_name": "HanaokaYuzu/Gemini-API",
+      "category": "api-reverse",
+      "target": "Google Gemini"
+    },
+    {
+      "full_name": "0x676e67/ninja",
+      "category": "api-reverse",
+      "target": "ChatGPT 代理"
+    },
+    {
+      "full_name": "sums001/Windows-Copilot-API",
+      "category": "api-reverse",
+      "target": "Windows Copilot"
+    },
+    {
+      "full_name": "yihong0618/SunoSongsCreator",
+      "category": "audio-gen",
+      "target": "Suno 音乐"
+    },
+    {
+      "full_name": "Strvm/meta-ai-api",
+      "category": "api-reverse",
+      "target": "Meta AI"
+    },
+    {
+      "full_name": "vmoranv/jshookmcp",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "LING71671/open-reverselab",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "xllm-go/bypass",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
+    },
+    {
+      "full_name": "lkimuk/ReArk",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "RockChinQ/free-one-api",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
+    },
+    {
+      "full_name": "symgraph/IDAssist",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "weirdmachine64/GhidraGPT",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "ntthanh2603/gemini-web-to-api",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
+    },
+    {
+      "full_name": "juzeon/poe-openai-proxy",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
+    },
+    {
+      "full_name": "PawanOsman/GoogleBard",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
+    }
   ],
   "settings": {
     "sort_by": "stars",
@@ -91,14 +237,171 @@
   },
   "discovery": {
     "keywords": [
-      "clean-room reimplementation",
-      "reverse engineering AI",
-      "reimplementation clone open source",
-      "clean room rewrite",
-      "AI reverse engineer"
+      "\"clean-room\" reimplementation",
+      "\"clean-room\" AI",
+      "\"reverse engineering\" AI",
+      "\"reverse-engineered\" API",
+      "\"reverse engineer\" agent",
+      "\"reverse-engineered\" \"Claude\"",
+      "\"逆向\" AI",
+      "\"重写\" AI"
     ],
     "min_stars": 100,
-    "max_results_per_keyword": 20,
-    "exclude_owners": []
+    "max_results_per_keyword": 30,
+    "exclude_owners": [],
+    "sort_orders": [
+      "stars",
+      "updated"
+    ],
+    "max_auto_add": 10,
+    "exclude_repos": [],
+    "auto_add_rules": [
+      {
+        "category": "creative",
+        "target": "Adobe Photoshop",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "photoshop"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe Illustrator",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "illustrator"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe Premiere Pro",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "premiere"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe Lightroom",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "lightroom"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe After Effects",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "after effects"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe InDesign",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "indesign"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Adobe Acrobat",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "acrobat"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Microsoft Word",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "microsoft word|word processor"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Microsoft PowerPoint",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "powerpoint"
+        ]
+      },
+      {
+        "category": "creative",
+        "target": "Avid Pro Tools",
+        "all_of": [
+          "clean[ -]room|reimplement|rewrit|written from scratch|重写",
+          "pro tools"
+        ]
+      },
+      {
+        "category": "audio-gen",
+        "target": "Suno / Udio",
+        "all_of": [
+          "reverse[ -]engineer|逆向",
+          "\\bapi\\b",
+          "\\b(?:suno|udio)\\b"
+        ]
+      },
+      {
+        "category": "image-gen",
+        "target": "Midjourney / DALL·E",
+        "all_of": [
+          "reverse[ -]engineer|逆向",
+          "\\bapi\\b",
+          "\\bmidjourney\\b|dall[ -]?e"
+        ]
+      },
+      {
+        "category": "video-gen",
+        "target": "Sora / Runway / Kling",
+        "all_of": [
+          "reverse[ -]engineer|逆向",
+          "\\bapi\\b",
+          "\\b(?:sora|runway|kling)\\b"
+        ]
+      },
+      {
+        "category": "api-reverse",
+        "target": "闭源 AI API",
+        "all_of": [
+          "reverse[ -]engineer\\w*\\W+(?:[a-z0-9-]+\\W+){0,4}(?:api|proxy)\\b|(?:api|proxy).{0,30}reverse[ -]engineer|逆向.{0,12}(?:API|接口)|(?:API|接口).{0,12}逆向",
+          "\\bapi\\b",
+          "chatgpt|gemini|copilot|deepseek|meta.?ai|doubao|豆包|claude|google bard"
+        ]
+      },
+      {
+        "category": "agent",
+        "target": "Claude Code / Cursor",
+        "all_of": [
+          "(?:reverse[ -]engineer\\w*|reimplement\\w*|rewrit\\w*|clean[ -]room)\\W+(?:(?:of|for|the|from|a|an)\\W+){0,3}(?:claude[ -]code|cursor)\\b|(?:claude[ -]code|cursor)(?:\\W+(?:architecture|runtime|agent))?\\W+(?:reimplementation|rewrite)|(?:Claude Code|Cursor)(?:的)?(?:逆向|重写)"
+        ]
+      },
+      {
+        "category": "replication",
+        "target": "任意应用 / 网站 / API",
+        "all_of": [
+          "reverse[ -]engineer|逆向",
+          "\\b(?:ai|llms?|gpt|mcp)\\b|artificial intelligence|language models?|人工智能|大模型",
+          "(?:any|arbitrary) (?:app|website|application|api)|任意(?:应用|网站|接口)"
+        ]
+      },
+      {
+        "category": "re-tooling",
+        "target": "AI 辅助逆向工程",
+        "all_of": [
+          "reverse[ -]engineer|逆向",
+          "\\b(?:ai|llms?|gpt|mcp)\\b|artificial intelligence|language models?|人工智能|大模型",
+          "\\b(?:ida|idapro|ghidra|frida|rizin|radare2|x64dbg|binary|binaries|disassembl\\w*|decompil\\w*)\\b|反编译|二进制|reverse[ -]engineering (?:assistant|workspace|tool|platform)"
+        ]
+      }
+    ],
+    "auto_exclude_patterns": [
+      "\\b(?:curated|collection|resources|tutorial|roadmap)\\b|资源合集|教程|资料合集|课程|学习笔记",
+      "protect\\w*.{0,160}against.{0,80}reverse|anti[ -]reverse|防逆向|反逆向",
+      "discord[ -]?bot|under the hood"
+    ]
   }
 }

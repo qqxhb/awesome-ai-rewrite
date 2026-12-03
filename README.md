@@ -4,7 +4,7 @@
 
 聚合 AI 辅助逆向工程、clean-room 重写和闭源 AI API 逆向项目。每日自动搜索新项目，按明确规则分类收录，并同步 Star、语言、License 和最近代码推送时间；无法确认的项目进入候选列表。
 
-![项目数](https://img.shields.io/badge/项目数-39-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-03%2014:43%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
+![项目数](https://img.shields.io/badge/项目数-39-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-03%2023:43%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
 
 **GitHub 仓库**：[qqxhb/awesome-ai-rewrite](https://github.com/qqxhb/awesome-ai-rewrite)
 
@@ -19,10 +19,10 @@
 
 | # | 项目 | ⭐ | 语言 | 对标 |
 | ---: | --- | ---: | --- | --- |
-| 1 | [`morluto/rea`](https://github.com/morluto/rea) | 488.1k | TypeScript | 通用逆向框架 (REA) |
+| 1 | [`morluto/rea`](https://github.com/morluto/rea) | 488.5k | TypeScript | 通用逆向框架 (REA) |
 | 2 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | 395.6k | TypeScript | Claude Code / AI Gateway |
-| 3 | [`storytold/photocraft`](https://github.com/storytold/photocraft) | 82.8k | Rust | Adobe Photoshop |
-| 4 | [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | 22.4k | Rust | Adobe Acrobat |
+| 3 | [`storytold/photocraft`](https://github.com/storytold/photocraft) | 82.9k | Rust | Adobe Photoshop |
+| 4 | [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | 22.5k | Rust | Adobe Acrobat |
 | 5 | [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | 19.4k | Rust | Adobe Premiere Pro |
 | 6 | [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | 18.9k | Rust | Microsoft Word |
 | 7 | [`storytold/lightcraft`](https://github.com/storytold/lightcraft) | 16.7k | Rust | Adobe Lightroom |
@@ -49,8 +49,8 @@
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [`storytold/photocraft`](https://github.com/storytold/photocraft) | Adobe Photoshop | PhotoCraft: An open-source photo editor written from scratch in pure Rust | 82.8k | Rust | Apache-2.0 | 2026-12-03 |
-| [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | Adobe Acrobat | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust | 22.4k | Rust | Apache-2.0 | 2026-12-03 |
+| [`storytold/photocraft`](https://github.com/storytold/photocraft) | Adobe Photoshop | PhotoCraft: An open-source photo editor written from scratch in pure Rust | 82.9k | Rust | Apache-2.0 | 2026-12-03 |
+| [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | Adobe Acrobat | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust | 22.5k | Rust | Apache-2.0 | 2026-12-03 |
 | [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | Adobe Premiere Pro | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust | 19.4k | Rust | Apache-2.0 | 2026-12-03 |
 | [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | Microsoft Word | WordCraft: an open-source, clean-room word processor in pure Rust | 18.9k | Rust | Apache-2.0 | 2026-12-03 |
 | [`storytold/lightcraft`](https://github.com/storytold/lightcraft) | Adobe Lightroom | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust | 16.7k | Rust | Apache-2.0 | 2026-12-03 |
@@ -72,7 +72,7 @@
 | --- | --- | --- | ---: | --- | --- | --- |
 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | Claude Code / AI Gateway | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 395.6k | TypeScript | MIT | 2026-12-03 |
 | [`alejandrobalderas/claude-code-from-source`](https://github.com/alejandrobalderas/claude-code-from-source) | Claude Code 架构逆向 | Architecture, patterns &amp; internals of Anthropic's AI coding agent — reverse-engineered from source maps | 3.0k | TypeScript | - | 2026-04-04 |
-| [`Enderfga/claw-orchestrator`](https://github.com/Enderfga/claw-orchestrator) | Claude Code / 多 Agent 编排 | Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write… | 639 | TypeScript | MIT | 2026-12-02 |
+| [`Enderfga/claw-orchestrator`](https://github.com/Enderfga/claw-orchestrator) | Claude Code / 多 Agent 编排 | Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write… | 640 | TypeScript | MIT | 2026-12-02 |
 
 <a id="category-re-tooling"></a>
 
@@ -90,10 +90,10 @@
 | [`LING71671/open-reverselab`](https://github.com/LING71671/open-reverselab) | AI 辅助逆向工程 | Open-source AI reverse-engineering workspace with a desktop app, red / blue / both analysis, parallel Goals, a security knowledge base, and… | 1.4k | Python | Apache-2.0 | 2026-12-03 |
 | [`lkimuk/ReArk`](https://github.com/lkimuk/ReArk) | AI 辅助逆向工程 | An intelligent reverse engineering and AI-assisted analysis tool for HarmonyOS NEXT (HAP/APP/ABC), Android (APK/AAB), iOS (IPA), and native… | 1.0k | C++ | Apache-2.0 | 2026-10-28 |
 | [`symgraph/IDAssist`](https://github.com/symgraph/IDAssist) | AI 辅助逆向工程 | AI-Powered Reverse Engineering Plugin for IDA Pro | 916 | Python | MIT | 2026-09-20 |
-| [`weirdmachine64/GhidraGPT`](https://github.com/weirdmachine64/GhidraGPT) | AI 辅助逆向工程 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | 851 | Java | Apache-2.0 | 2026-07-22 |
+| [`weirdmachine64/GhidraGPT`](https://github.com/weirdmachine64/GhidraGPT) | AI 辅助逆向工程 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | 852 | Java | Apache-2.0 | 2026-07-22 |
 | [`index-login/MobileRE-Skill`](https://github.com/index-login/MobileRE-Skill) | AI 辅助逆向工程 | AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering. | 304 | JavaScript | MIT | 2026-11-08 |
 | [`akiselev/ghidra-cli`](https://github.com/akiselev/ghidra-cli) | AI 辅助逆向工程 | Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and structured JSON output for AI agents like… | 271 | Rust | GPL-3.0 | 2026-10-18 |
-| [`haiou-666/Haiou-workshop`](https://github.com/haiou-666/Haiou-workshop) | AI 辅助逆向工程 | 海鸥工坊（Haiou Workshop）｜面向逆向工程、授权渗透测试与安全研发的 AI 专业工作台。内置rea逆向流程，融合 Codex、Claude Code 与 DeepSeek Harness，整合专业技能库、REA 分析能力及按需工具链，辅助开展二进制分析、Web/AP… | 256 | - | MIT | 2026-10-25 |
+| [`haiou-666/Haiou-workshop`](https://github.com/haiou-666/Haiou-workshop) | AI 辅助逆向工程 | 海鸥工坊（Haiou Workshop）｜面向逆向工程、授权渗透测试与安全研发的 AI 专业工作台。内置rea逆向流程，融合 Codex、Claude Code 与 DeepSeek Harness，整合专业技能库、REA 分析能力及按需工具链，辅助开展二进制分析、Web/AP… | 258 | - | MIT | 2026-10-25 |
 | [`sjkim1127/Reversecore_MCP`](https://github.com/sjkim1127/Reversecore_MCP) | AI 辅助逆向工程 | A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware analysis, forensics, vulnerability re… | 226 | Python | MIT | 2026-12-03 |
 
 <a id="category-replication"></a>
@@ -106,9 +106,9 @@
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [`morluto/rea`](https://github.com/morluto/rea) | 通用逆向框架 (REA) | Reverse engineer anything with agents, from app behavior down to native binaries. | 488.1k | TypeScript | MIT | 2026-12-03 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 通用逆向框架 (REA) | Reverse engineer anything with agents, from app behavior down to native binaries. | 488.5k | TypeScript | MIT | 2026-12-03 |
 | [`Jakeschincariol/replica-skill`](https://github.com/Jakeschincariol/replica-skill) | 任意应用 clean-room 克隆 | Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. | 11.3k | Python | MIT | 2026-10-03 |
-| [`kalil0321/reverse-api-engineer`](https://github.com/kalil0321/reverse-api-engineer) | 网站逆向成 API | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 5.0k | Python | MIT | 2026-11-29 |
+| [`kalil0321/reverse-api-engineer`](https://github.com/kalil0321/reverse-api-engineer) | 网站逆向成 API | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 5.1k | Python | MIT | 2026-11-29 |
 | [`Integuru-AI/Integuru`](https://github.com/Integuru-AI/Integuru) | 逆向构建任意 API 集成 | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | 4.8k | Python | AGPL-3.0 | 2026-06-24 |
 
 <a id="category-api-reverse"></a>
@@ -127,7 +127,7 @@
 | [`sums001/Windows-Copilot-API`](https://github.com/sums001/Windows-Copilot-API) | Windows Copilot | An unofficial, OpenAI-compatible REST wrapper for the Windows Copilot interface, for experimentation and research. Access to GPT-4 and GPT-… | 1.3k | Python | MIT | 2026-10-30 |
 | [`xllm-go/bypass`](https://github.com/xllm-go/bypass) | 闭源 AI API | 集成了openai-api、coze、deepseek、cursor、windsurf、qodo、blackbox、you、grok、bing 绘画 多款AI的聊天逆向接口适配到 OpenAI API 标准接口服务端。 | 1.2k | Go | GPL-3.0 | 2026-06-24 |
 | [`RockChinQ/free-one-api`](https://github.com/RockChinQ/free-one-api) | 闭源 AI API | LLM 逆向工程接口管理 &#124; 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 &#124;&#124; ChatGPT reverse engineering API mana… | 962 | Rust | AGPL-3.0 | 2026-11-21 |
-| [`ntthanh2603/gemini-web-to-api`](https://github.com/ntthanh2603/gemini-web-to-api) | 闭源 AI API | ✨Reverse-engineered API for Gemini web app. It can be used as a genuine API key from OpenAI, Gemini, and Claude. | 712 | Go | MIT | 2026-11-26 |
+| [`ntthanh2603/gemini-web-to-api`](https://github.com/ntthanh2603/gemini-web-to-api) | 闭源 AI API | ✨Reverse-engineered API for Gemini web app. It can be used as a genuine API key from OpenAI, Gemini, and Claude. | 713 | Go | MIT | 2026-11-26 |
 | [`juzeon/poe-openai-proxy`](https://github.com/juzeon/poe-openai-proxy) | 闭源 AI API | A wrapper that lets you use the reverse-engineered Python library poe-api library as if it was the OpenAI API for ChatGPT. You can connect… | 452 | Go | GPL-3.0 | 2025-06-07 |
 | [`PawanOsman/GoogleBard`](https://github.com/PawanOsman/GoogleBard) | 闭源 AI API | GoogleBard - A reverse engineered API for Google Bard chatbot for NodeJS | 416 | TypeScript | MIT | 2024-01-11 |
 | [`Strvm/meta-ai-api`](https://github.com/Strvm/meta-ai-api) | Meta AI | Llama 3 API 70B &amp; 405B (MetaAI Reverse Engineered) | 409 | Python | - | 2024-11-12 |

@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T12:56:13.701515+00:00",
+  "generated_at": "2026-12-05T05:58:49.694431+00:00",
   "total": 118,
   "note": "未自动收录的候选。审核后可加入 config.json；拒绝的项目加入 discovery.exclude_repos。cached 表示本轮未重新搜索到，不能视为最新数据。",
   "candidates": [
     {
       "full_name": "zhaoxuya520/reverse-skill",
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
-      "stars": 45740,
+      "stars": 45774,
       "language": "PowerShell",
       "html_url": "https://github.com/zhaoxuya520/reverse-skill",
-      "updated_at": "2026-12-04T12:23:57Z",
+      "updated_at": "2026-12-05T05:55:55Z",
       "pushed_at": "2026-11-14T13:59:55Z",
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI",
@@ -24,11 +24,11 @@
     {
       "full_name": "JuneYaooo/rea-video",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "stars": 16124,
+      "stars": 16285,
       "language": "Python",
       "html_url": "https://github.com/JuneYaooo/rea-video",
-      "updated_at": "2026-12-04T12:51:13Z",
-      "pushed_at": "2026-12-04T11:05:24Z",
+      "updated_at": "2026-12-05T05:46:50Z",
+      "pushed_at": "2026-12-05T03:13:17Z",
       "topics": [
         "agent-skills",
         "ai-video",
@@ -51,7 +51,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -63,7 +63,7 @@
       "stars": 9750,
       "language": "HTML",
       "html_url": "https://github.com/alufers/mitmproxy2swagger",
-      "updated_at": "2026-12-04T08:47:32Z",
+      "updated_at": "2026-12-05T01:56:49Z",
       "pushed_at": "2026-11-23T18:38:13Z",
       "topics": [
         "mitmproxy",
@@ -73,7 +73,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -82,10 +82,10 @@
     {
       "full_name": "qybaihe/bla",
       "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-      "stars": 8044,
+      "stars": 8244,
       "language": "TypeScript",
       "html_url": "https://github.com/qybaihe/bla",
-      "updated_at": "2026-12-04T12:52:02Z",
+      "updated_at": "2026-12-05T05:52:12Z",
       "pushed_at": "2026-12-04T10:15:33Z",
       "topics": [
         "adversarial-ai",
@@ -110,7 +110,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:29:16.835247+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -127,7 +127,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -136,11 +136,11 @@
     {
       "full_name": "storytold/figcraft",
       "description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
-      "stars": 5735,
+      "stars": 5754,
       "language": "Rust",
       "html_url": "https://github.com/storytold/figcraft",
-      "updated_at": "2026-12-04T12:41:24Z",
-      "pushed_at": "2026-12-04T12:17:34Z",
+      "updated_at": "2026-12-05T05:12:29Z",
+      "pushed_at": "2026-12-04T21:58:03Z",
       "topics": [
         "design",
         "rust",
@@ -148,7 +148,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -157,10 +157,10 @@
     {
       "full_name": "nageoffer/ragent",
       "description": "企业级 Agentic RAG 智能体 - 全链路覆盖文档解析、多路检索、意图识别、问题重写、会话记忆、MCP 工具调用与深度思考。面向真实业务场景，从 0 到 1 完整工程实现。",
-      "stars": 4542,
+      "stars": 4545,
       "language": "Java",
       "html_url": "https://github.com/nageoffer/ragent",
-      "updated_at": "2026-12-04T11:12:24Z",
+      "updated_at": "2026-12-05T02:03:45Z",
       "pushed_at": "2026-12-03T15:58:53Z",
       "topics": [
         "agent",
@@ -173,7 +173,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"重写\" AI"
@@ -182,10 +182,10 @@
     {
       "full_name": "NiazMorshed2007/reanimate",
       "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
-      "stars": 3196,
+      "stars": 3240,
       "language": "JavaScript",
       "html_url": "https://github.com/NiazMorshed2007/reanimate",
-      "updated_at": "2026-12-04T12:37:10Z",
+      "updated_at": "2026-12-05T05:37:32Z",
       "pushed_at": "2026-10-31T12:49:35Z",
       "topics": [
         "agent-skills",
@@ -198,7 +198,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -227,7 +227,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -236,15 +236,15 @@
     {
       "full_name": "jackwener/xiaohongshu-cli",
       "description": "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API",
-      "stars": 2759,
+      "stars": 2760,
       "language": "Python",
       "html_url": "https://github.com/jackwener/xiaohongshu-cli",
-      "updated_at": "2026-12-04T12:48:23Z",
+      "updated_at": "2026-12-05T03:33:13Z",
       "pushed_at": "2026-12-04T05:38:11Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -253,15 +253,15 @@
     {
       "full_name": "cranebeaker/coop-anything",
       "description": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
-      "stars": 2265,
+      "stars": 2270,
       "language": "Python",
       "html_url": "https://github.com/cranebeaker/coop-anything",
-      "updated_at": "2026-12-04T11:39:18Z",
+      "updated_at": "2026-12-05T03:53:34Z",
       "pushed_at": "2026-11-25T21:14:50Z",
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -280,15 +280,15 @@
     {
       "full_name": "czg86389-hub/muse2api",
       "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
-      "stars": 1928,
+      "stars": 1935,
       "language": "Python",
       "html_url": "https://github.com/czg86389-hub/muse2api",
-      "updated_at": "2026-12-04T12:10:43Z",
+      "updated_at": "2026-12-05T05:16:12Z",
       "pushed_at": "2026-11-28T14:20:14Z",
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -297,10 +297,10 @@
     {
       "full_name": "miscusi-peek/cheatengine-mcp-bridge",
       "description": "Connect your favorite AI agents directly to Cheat Engine via MCP. Automate reverse engineering, pointer scanning, and memory analysis using natural language.",
-      "stars": 1888,
+      "stars": 1890,
       "language": "Lua",
       "html_url": "https://github.com/miscusi-peek/cheatengine-mcp-bridge",
-      "updated_at": "2026-12-04T03:06:50Z",
+      "updated_at": "2026-12-04T23:34:02Z",
       "pushed_at": "2026-08-14T08:14:14Z",
       "topics": [
         "ai-agents",
@@ -326,7 +326,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -338,12 +338,12 @@
       "stars": 1801,
       "language": "JavaScript",
       "html_url": "https://github.com/cv-cat/XianYuApis",
-      "updated_at": "2026-12-04T12:36:58Z",
+      "updated_at": "2026-12-04T23:59:38Z",
       "pushed_at": "2026-08-18T15:05:23Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -360,7 +360,7 @@
       "topics": [],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -369,15 +369,15 @@
     {
       "full_name": "NabilRFG12/Reverse-Engineer-anything",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 1400,
+      "stars": 1402,
       "language": "",
       "html_url": "https://github.com/NabilRFG12/Reverse-Engineer-anything",
-      "updated_at": "2026-12-03T23:28:10Z",
+      "updated_at": "2026-12-05T03:58:10Z",
       "pushed_at": "2026-10-08T22:33:35Z",
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -386,10 +386,10 @@
     {
       "full_name": "2akouwu/reverify",
       "description": "Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets. Reverse engineering is the proving ground. MCP server + CLI.",
-      "stars": 1360,
+      "stars": 1362,
       "language": "Python",
       "html_url": "https://github.com/2akouwu/reverify",
-      "updated_at": "2026-12-04T06:34:15Z",
+      "updated_at": "2026-12-04T23:23:09Z",
       "pushed_at": "2026-11-01T11:28:54Z",
       "topics": [
         "ai",
@@ -415,7 +415,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:29:16.835247+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -424,10 +424,10 @@
     {
       "full_name": "LunarXuan/image-prompt-reverse",
       "description": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity AI image-to-prompt reverse-engineering Agent Skill.",
-      "stars": 1291,
+      "stars": 1303,
       "language": "",
       "html_url": "https://github.com/LunarXuan/image-prompt-reverse",
-      "updated_at": "2026-12-04T12:45:24Z",
+      "updated_at": "2026-12-05T05:22:20Z",
       "pushed_at": "2026-11-27T18:34:01Z",
       "topics": [
         "agent-skills",
@@ -442,7 +442,7 @@
       ],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -463,7 +463,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:29:16.835247+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -480,7 +480,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -489,15 +489,15 @@
     {
       "full_name": "mrphrazer/reverser_ai",
       "description": "Provides automated reverse engineering assistance through the use of local large language models (LLMs) on consumer hardware.",
-      "stars": 1182,
+      "stars": 1183,
       "language": "Python",
       "html_url": "https://github.com/mrphrazer/reverser_ai",
-      "updated_at": "2026-12-03T15:01:25Z",
+      "updated_at": "2026-12-04T18:00:51Z",
       "pushed_at": "2026-05-20T11:24:36Z",
       "topics": [],
       "license": "GPL-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -506,10 +506,10 @@
     {
       "full_name": "cutetailbud/ff-ruyijs",
       "description": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
-      "stars": 1142,
+      "stars": 1147,
       "language": "C++",
       "html_url": "https://github.com/cutetailbud/ff-ruyijs",
-      "updated_at": "2026-12-04T08:22:46Z",
+      "updated_at": "2026-12-05T05:09:09Z",
       "pushed_at": "2026-11-26T09:03:49Z",
       "topics": [
         "anti-bot",
@@ -523,7 +523,7 @@
       ],
       "license": "AGPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -532,15 +532,15 @@
     {
       "full_name": "jackwener/boss-cli",
       "description": "A CLI for BOSS 直聘 — search jobs, view recommendations, manage applications via reverse-engineered API ",
-      "stars": 1075,
+      "stars": 1076,
       "language": "Python",
       "html_url": "https://github.com/jackwener/boss-cli",
-      "updated_at": "2026-12-04T09:59:38Z",
+      "updated_at": "2026-12-04T16:02:09Z",
       "pushed_at": "2026-10-09T08:59:32Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -567,7 +567,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -576,10 +576,10 @@
     {
       "full_name": "shazamio/ShazamIO",
       "description": "🎵 Is a free asynchronous library from reverse engineered Shazam API written in Python 3.10+ with asyncio and aiohttp.",
-      "stars": 1038,
+      "stars": 1040,
       "language": "Python",
       "html_url": "https://github.com/shazamio/ShazamIO",
-      "updated_at": "2026-12-03T22:19:06Z",
+      "updated_at": "2026-12-05T01:31:23Z",
       "pushed_at": "2026-11-30T03:22:20Z",
       "topics": [
         "aiohttp",
@@ -594,7 +594,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -603,15 +603,15 @@
     {
       "full_name": "WhiteNightShadow/firefox-reverse",
       "description": "🦊 内置 AI 逆向 Agent 的 Firefox — 通用 JS/JSVMP/WASM/签名逆向工作站，SpiderMonkey 引擎层非侵入 trace，把加密参数从黑盒还原成不依赖浏览器的纯算法",
-      "stars": 1033,
+      "stars": 1034,
       "language": "JavaScript",
       "html_url": "https://github.com/WhiteNightShadow/firefox-reverse",
-      "updated_at": "2026-12-04T08:29:18Z",
+      "updated_at": "2026-12-05T05:34:36Z",
       "pushed_at": "2026-11-24T16:12:57Z",
       "topics": [],
       "license": "AGPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -646,7 +646,7 @@
       ],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -663,7 +663,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -680,7 +680,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -697,7 +697,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -724,7 +724,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -761,7 +761,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -784,7 +784,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -793,10 +793,10 @@
     {
       "full_name": "ruvnet/open-claude-code",
       "description": "Nightly Claude Code CLI Decompile — Reverse Engineered & Rebuilt",
-      "stars": 585,
+      "stars": 586,
       "language": "JavaScript",
       "html_url": "https://github.com/ruvnet/open-claude-code",
-      "updated_at": "2026-12-03T16:11:36Z",
+      "updated_at": "2026-12-05T04:28:55Z",
       "pushed_at": "2026-12-01T03:11:59Z",
       "topics": [
         "agentic-ai",
@@ -809,7 +809,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" AI",
@@ -819,10 +819,10 @@
     {
       "full_name": "lemonadesaltbagel/crab",
       "description": "CRAB (Clean Rebuild of Anything's Behavior): rebuild software from behavior, not source code. An MCP-powered toolkit for black-box observation, clean-room reimplementation, and behavioral verification.",
-      "stars": 564,
+      "stars": 575,
       "language": "Python",
       "html_url": "https://github.com/lemonadesaltbagel/crab",
-      "updated_at": "2026-12-04T10:41:46Z",
+      "updated_at": "2026-12-05T02:40:18Z",
       "pushed_at": "2026-11-14T05:37:04Z",
       "topics": [
         "ai-agents",
@@ -838,7 +838,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -855,7 +855,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -864,15 +864,15 @@
     {
       "full_name": "senlindesign/taste-skill",
       "description": "Claude Code skill — reverse-engineer any website's design taste: concrete tokens + opinionated trade-offs (WHY, not just WHAT)",
-      "stars": 542,
+      "stars": 545,
       "language": "JavaScript",
       "html_url": "https://github.com/senlindesign/taste-skill",
-      "updated_at": "2026-12-03T22:25:08Z",
+      "updated_at": "2026-12-04T22:44:32Z",
       "pushed_at": "2026-07-07T08:33:04Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -881,10 +881,10 @@
     {
       "full_name": "Jakeschincariol/console-skill",
       "description": "11 Claude skills that port PlayStation 2 games you own to PC: reverse engineer the code, rebuild the graphics and backend, any controller, play it anywhere, then mod it however you want.",
-      "stars": 536,
+      "stars": 540,
       "language": "Python",
       "html_url": "https://github.com/Jakeschincariol/console-skill",
-      "updated_at": "2026-12-04T09:02:55Z",
+      "updated_at": "2026-12-05T00:01:13Z",
       "pushed_at": "2026-10-22T14:14:45Z",
       "topics": [
         "claude",
@@ -898,7 +898,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -915,7 +915,7 @@
       "topics": [],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -932,7 +932,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -941,15 +941,15 @@
     {
       "full_name": "llnl/OGhidra",
       "description": "OGhidra bridges Large Language Models (LLMs) via Ollama with the Ghidra reverse engineering platform, enabling AI-driven binary analysis through natural language. Interact with Ghidra using conversational queries and automate complex reverse engineering workflows.",
-      "stars": 474,
+      "stars": 475,
       "language": "Python",
       "html_url": "https://github.com/llnl/OGhidra",
-      "updated_at": "2026-11-30T18:01:58Z",
+      "updated_at": "2026-12-04T18:39:53Z",
       "pushed_at": "2026-12-02T17:18:34Z",
       "topics": [],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -981,52 +981,27 @@
     {
       "full_name": "shengdingbox/aibotgo",
       "description": "🚀 AI 长文本大模型逆向API白嫖测试【特长：长文本解读整理】，支持高速流式输出、智能体对话、联网搜索、长文档解读、图像OCR、多轮对话，零配置部署，多路token支持，自动清理会话痕迹。",
-      "stars": 441,
+      "stars": 442,
       "language": "Java",
       "html_url": "https://github.com/shengdingbox/aibotgo",
-      "updated_at": "2026-12-03T19:50:51Z",
+      "updated_at": "2026-12-05T05:12:23Z",
       "pushed_at": "2025-12-05T03:26:43Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
       ]
     },
     {
-      "full_name": "dmytrostriletskyi/threads-net",
-      "description": "Unofficial and reverse-engineered Threads (threads.net) Python API wrapper. Created for academic purposes and is not intended to be used in real software.",
-      "stars": 424,
-      "language": "Python",
-      "html_url": "https://github.com/dmytrostriletskyi/threads-net",
-      "updated_at": "2026-11-28T23:35:13Z",
-      "pushed_at": "2023-10-12T08:23:12Z",
-      "topics": [
-        "instagram-api",
-        "meta",
-        "python3",
-        "threads",
-        "threads-api",
-        "threads-client",
-        "threads-net"
-      ],
-      "license": "",
-      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
-      "discovery_status": "fresh",
-      "matched_queries": [
-        "\"reverse-engineered\" API"
-      ]
-    },
-    {
       "full_name": "xob0t/gpmc",
       "description": "Google Photos client based on reverse engineered mobile API.",
-      "stars": 423,
+      "stars": 424,
       "language": "Python",
       "html_url": "https://github.com/xob0t/gpmc",
-      "updated_at": "2026-12-04T07:29:32Z",
+      "updated_at": "2026-12-04T16:09:41Z",
       "pushed_at": "2026-11-01T22:07:59Z",
       "topics": [
         "cli",
@@ -1041,7 +1016,32 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
+      "discovery_status": "fresh",
+      "matched_queries": [
+        "\"reverse-engineered\" API"
+      ]
+    },
+    {
+      "full_name": "dmytrostriletskyi/threads-net",
+      "description": "Unofficial and reverse-engineered Threads (threads.net) Python API wrapper. Created for academic purposes and is not intended to be used in real software.",
+      "stars": 423,
+      "language": "Python",
+      "html_url": "https://github.com/dmytrostriletskyi/threads-net",
+      "updated_at": "2026-12-04T20:24:10Z",
+      "pushed_at": "2023-10-12T08:23:12Z",
+      "topics": [
+        "instagram-api",
+        "meta",
+        "python3",
+        "threads",
+        "threads-api",
+        "threads-client",
+        "threads-net"
+      ],
+      "license": "",
+      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1058,7 +1058,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1082,7 +1082,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1099,7 +1099,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1116,7 +1116,7 @@
       "topics": [],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1125,15 +1125,15 @@
     {
       "full_name": "cv-cat/TaoBaoApis",
       "description": "淘宝算法逆向，淘宝api，websockets自动运营，淘宝AI Agent基座",
-      "stars": 372,
+      "stars": 373,
       "language": "Python",
       "html_url": "https://github.com/cv-cat/TaoBaoApis",
-      "updated_at": "2026-12-01T05:51:45Z",
+      "updated_at": "2026-12-04T14:30:54Z",
       "pushed_at": "2026-08-18T15:05:03Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1158,7 +1158,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1180,7 +1180,7 @@
       "stars": 359,
       "language": "Python",
       "html_url": "https://github.com/wangchuxiaoji-oss/doubao2api",
-      "updated_at": "2026-12-04T09:35:08Z",
+      "updated_at": "2026-12-05T02:03:15Z",
       "pushed_at": "2026-05-24T12:14:21Z",
       "topics": [
         "ai-agent",
@@ -1201,7 +1201,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent",
@@ -1219,7 +1219,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1241,7 +1241,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -1258,7 +1258,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1275,7 +1275,7 @@
       "topics": [],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1292,7 +1292,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -1301,10 +1301,10 @@
     {
       "full_name": "alextnetto/res",
       "description": "Agent skill to reverse engineer a SaaS product through the browser into a knowledge base for rebuilding it: screens, rules, data model, design tokens and production barriers, without touching production data.",
-      "stars": 327,
+      "stars": 328,
       "language": "JavaScript",
       "html_url": "https://github.com/alextnetto/res",
-      "updated_at": "2026-12-02T07:01:32Z",
+      "updated_at": "2026-12-04T22:20:45Z",
       "pushed_at": "2026-10-17T18:20:42Z",
       "topics": [
         "agent-skills",
@@ -1317,7 +1317,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -1339,7 +1339,7 @@
       ],
       "license": "ISC",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -1366,7 +1366,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -1375,10 +1375,10 @@
     {
       "full_name": "prime-radiant-inc/greenfield",
       "description": "A Claude Code plugin that reverse-engineers clean behavioral specs, test vectors, and acceptance criteria from any codebase, producing a provenance trail so a fresh team can reimplement without inheriting the original's internal structure.",
-      "stars": 310,
+      "stars": 311,
       "language": "",
       "html_url": "https://github.com/prime-radiant-inc/greenfield",
-      "updated_at": "2026-12-04T12:00:20Z",
+      "updated_at": "2026-12-05T05:26:38Z",
       "pushed_at": "2026-08-06T17:56:11Z",
       "topics": [
         "ai-agents",
@@ -1388,7 +1388,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -1427,7 +1427,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\"",
@@ -1437,10 +1437,10 @@
     {
       "full_name": "noemica-io/open-claude-in-chrome",
       "description": "Claude in Chrome, reverse-engineered and open-source. No domain blocklist. Any Chromium browser. Same 18 MCP tools, same performance.",
-      "stars": 300,
+      "stars": 303,
       "language": "HTML",
       "html_url": "https://github.com/noemica-io/open-claude-in-chrome",
-      "updated_at": "2026-11-30T11:15:31Z",
+      "updated_at": "2026-12-04T16:28:40Z",
       "pushed_at": "2026-09-22T18:45:30Z",
       "topics": [
         "ai-agent",
@@ -1458,7 +1458,7 @@
       ],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -1487,10 +1487,10 @@
     {
       "full_name": "dslsdzc/rev-skills",
       "description": "122 个逆向工程 AI 技能：恶意软件分析 / 软件逆向 / 固件嵌入式 / 协议逆向 / 移动应用 / 脱壳反混淆 / 软件破解 / 漏洞挖掘 / 托管代码 / 取证情报 / CTF。",
-      "stars": 285,
+      "stars": 286,
       "language": "JavaScript",
       "html_url": "https://github.com/dslsdzc/rev-skills",
-      "updated_at": "2026-12-03T18:24:38Z",
+      "updated_at": "2026-12-04T22:21:34Z",
       "pushed_at": "2026-10-11T20:15:49Z",
       "topics": [
         "ai-agents",
@@ -1508,7 +1508,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1517,11 +1517,11 @@
     {
       "full_name": "replicraft/remade",
       "description": "A community-curated directory for exploring, requesting, and supporting independently recreated software",
-      "stars": 284,
+      "stars": 285,
       "language": "TypeScript",
       "html_url": "https://github.com/replicraft/remade",
-      "updated_at": "2026-12-03T15:38:50Z",
-      "pushed_at": "2026-12-03T09:26:06Z",
+      "updated_at": "2026-12-05T02:39:05Z",
+      "pushed_at": "2026-12-04T16:24:44Z",
       "topics": [
         "clean-room",
         "clean-room-reimplementation",
@@ -1546,7 +1546,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -1563,7 +1563,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-04T12:54:54.088283+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1580,7 +1580,7 @@
       "topics": [],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI",
@@ -1590,11 +1590,11 @@
     {
       "full_name": "AlienTechSoftware/notecraft",
       "description": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
-      "stars": 270,
+      "stars": 272,
       "language": "Rust",
       "html_url": "https://github.com/AlienTechSoftware/notecraft",
-      "updated_at": "2026-12-04T08:41:56Z",
-      "pushed_at": "2026-12-04T11:24:13Z",
+      "updated_at": "2026-12-04T21:38:16Z",
+      "pushed_at": "2026-12-05T05:49:04Z",
       "topics": [
         "art",
         "artcraft",
@@ -1613,7 +1613,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -1630,7 +1630,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1647,7 +1647,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -1656,11 +1656,11 @@
     {
       "full_name": "1276486/ZERO-X-Bypass-Jailbreak",
       "description": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
-      "stars": 247,
+      "stars": 253,
       "language": "PowerShell",
       "html_url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
-      "updated_at": "2026-12-04T12:32:48Z",
-      "pushed_at": "2026-12-03T02:00:18Z",
+      "updated_at": "2026-12-05T02:18:42Z",
+      "pushed_at": "2026-12-05T02:00:23Z",
       "topics": [
         "ai-jailbreak",
         "ai-security",
@@ -1685,7 +1685,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1694,10 +1694,10 @@
     {
       "full_name": "xiazhuo123456789/vibe-knowledge-video",
       "description": "Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）",
-      "stars": 237,
+      "stars": 238,
       "language": "Python",
       "html_url": "https://github.com/xiazhuo123456789/vibe-knowledge-video",
-      "updated_at": "2026-12-04T03:06:56Z",
+      "updated_at": "2026-12-04T18:37:10Z",
       "pushed_at": "2026-10-31T07:33:12Z",
       "topics": [
         "ai-video",
@@ -1713,7 +1713,7 @@
       ],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1742,7 +1742,7 @@
       ],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1759,10 +1759,27 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"重写\" AI"
+      ]
+    },
+    {
+      "full_name": "daijro/honeydew",
+      "description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
+      "stars": 226,
+      "language": "Rust",
+      "html_url": "https://github.com/daijro/honeydew",
+      "updated_at": "2026-12-04T22:17:04Z",
+      "pushed_at": "2026-12-01T23:42:27Z",
+      "topics": [],
+      "license": "GPL-3.0",
+      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
+      "discovery_status": "fresh",
+      "matched_queries": [
+        "\"clean-room\" reimplementation"
       ]
     },
     {
@@ -1776,27 +1793,10 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
-      ]
-    },
-    {
-      "full_name": "daijro/honeydew",
-      "description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
-      "stars": 222,
-      "language": "Rust",
-      "html_url": "https://github.com/daijro/honeydew",
-      "updated_at": "2026-12-04T09:47:23Z",
-      "pushed_at": "2026-12-01T23:42:27Z",
-      "topics": [],
-      "license": "GPL-3.0",
-      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
-      "discovery_status": "fresh",
-      "matched_queries": [
-        "\"clean-room\" reimplementation"
       ]
     },
     {
@@ -1817,7 +1817,7 @@
       ],
       "license": "MulanPSL-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -1836,10 +1836,10 @@
     {
       "full_name": "duwqijlk/browser-capture",
       "description": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8",
-      "stars": 207,
+      "stars": 209,
       "language": "JavaScript",
       "html_url": "https://github.com/duwqijlk/browser-capture",
-      "updated_at": "2026-12-04T09:42:26Z",
+      "updated_at": "2026-12-05T01:51:08Z",
       "pushed_at": "2026-11-23T08:19:50Z",
       "topics": [
         "adspower",
@@ -1854,7 +1854,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -1878,7 +1878,7 @@
       ],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1921,7 +1921,7 @@
       ],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"clean-room\" reimplementation"
@@ -1944,7 +1944,7 @@
       ],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -1969,7 +1969,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2000,7 +2000,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2024,7 +2024,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -2045,7 +2045,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2071,7 +2071,7 @@
       ],
       "license": "GPL-3.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -2080,10 +2080,10 @@
     {
       "full_name": "Speedrunlab/reverse-engineer-anything-self-learning-loop",
       "description": "Agent skill: examine a product you're authorised to rebuild, build your own, then test against the original and fix gaps until every must-have on a written checklist passes. Inspired by REA (@morluto), not affiliated. MIT.",
-      "stars": 156,
+      "stars": 158,
       "language": "",
       "html_url": "https://github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop",
-      "updated_at": "2026-12-03T15:52:09Z",
+      "updated_at": "2026-12-05T05:10:46Z",
       "pushed_at": "2026-10-25T23:55:53Z",
       "topics": [
         "agent-skills",
@@ -2096,7 +2096,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -2136,7 +2136,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -2153,7 +2153,7 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2179,7 +2179,7 @@
       ],
       "license": "NOASSERTION",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -2202,7 +2202,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2228,7 +2228,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -2251,7 +2251,7 @@
       ],
       "license": "Unlicense",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -2264,11 +2264,11 @@
       "language": "Go",
       "html_url": "https://github.com/2951461586/DeepAICode2API",
       "updated_at": "2026-12-04T07:10:20Z",
-      "pushed_at": "2026-12-04T09:15:11Z",
+      "pushed_at": "2026-12-04T13:36:20Z",
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -2292,7 +2292,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2313,7 +2313,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -2351,7 +2351,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -2360,15 +2360,15 @@
     {
       "full_name": "777genius/claude-code-working",
       "description": "Working reverse-engineered Claude Code CLI rebuilt from source analysis to reproduce the original terminal workflow",
-      "stars": 125,
+      "stars": 124,
       "language": "TypeScript",
       "html_url": "https://github.com/777genius/claude-code-working",
-      "updated_at": "2026-11-19T05:03:00Z",
+      "updated_at": "2026-12-04T14:25:18Z",
       "pushed_at": "2026-04-18T11:53:13Z",
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -2401,7 +2401,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" \"Claude\""
@@ -2439,7 +2439,7 @@
       ],
       "license": "Unlicense",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2456,7 +2456,7 @@
       "topics": [],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"
@@ -2479,10 +2479,27 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
+      ]
+    },
+    {
+      "full_name": "michaelshimeles/sketch",
+      "description": "Native Rust (egui/wgpu) infinite canvas design app, a clean-room reimplementation reverse engineered from Paper",
+      "stars": 105,
+      "language": "Rust",
+      "html_url": "https://github.com/michaelshimeles/sketch",
+      "updated_at": "2026-12-05T03:14:07Z",
+      "pushed_at": "2026-10-22T01:26:03Z",
+      "topics": [],
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
+      "discovery_status": "fresh",
+      "matched_queries": [
+        "\"clean-room\" reimplementation"
       ]
     },
     {
@@ -2496,7 +2513,7 @@
       "topics": [],
       "license": "Apache-2.0",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -2517,7 +2534,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse-engineered\" API"
@@ -2534,28 +2551,11 @@
       "topics": [],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent",
         "\"逆向\" AI"
-      ]
-    },
-    {
-      "full_name": "michaelshimeles/sketch",
-      "description": "Native Rust (egui/wgpu) infinite canvas design app, a clean-room reimplementation reverse engineered from Paper",
-      "stars": 104,
-      "language": "Rust",
-      "html_url": "https://github.com/michaelshimeles/sketch",
-      "updated_at": "2026-12-03T18:25:07Z",
-      "pushed_at": "2026-10-22T01:26:03Z",
-      "topics": [],
-      "license": "Apache-2.0",
-      "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
-      "discovery_status": "fresh",
-      "matched_queries": [
-        "\"clean-room\" reimplementation"
       ]
     },
     {
@@ -2574,7 +2574,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineering\" AI"
@@ -2604,7 +2604,7 @@
       ],
       "license": "",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"逆向\" AI"
@@ -2642,7 +2642,7 @@
       ],
       "license": "MIT",
       "first_seen_at": "2026-12-03T14:24:35.590508+00:00",
-      "last_seen_at": "2026-12-04T12:54:54.088283+00:00",
+      "last_seen_at": "2026-12-05T05:57:36.929885+00:00",
       "discovery_status": "fresh",
       "matched_queries": [
         "\"reverse engineer\" agent"

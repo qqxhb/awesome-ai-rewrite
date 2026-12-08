@@ -248,6 +248,11 @@
       "full_name": "sjkim1127/Reversecore_MCP",
       "category": "re-tooling",
       "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "re-tooling",
+      "target": "AI 辅助逆向工程"
     }
   ],
   "settings": {

@@ -4,7 +4,7 @@
 
 聚合 AI 辅助逆向工程、clean-room 重写和闭源 AI API 逆向项目。每日自动搜索新项目，按明确规则分类收录，并同步 Star、语言、License 和最近代码推送时间；无法确认的项目进入候选列表。
 
-![项目数](https://img.shields.io/badge/项目数-40-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-18%2003:55%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
+![项目数](https://img.shields.io/badge/项目数-40-brightgreen) ![总 Stars](https://img.shields.io/badge/总_Stars-1.2M-yellow) ![更新时间](https://img.shields.io/badge/更新-2026-12-19%2003:50%20UTC-blue) [![自动更新](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml/badge.svg)](https://github.com/qqxhb/awesome-ai-rewrite/actions/workflows/update.yml)
 
 **GitHub 仓库**：[qqxhb/awesome-ai-rewrite](https://github.com/qqxhb/awesome-ai-rewrite)
 
@@ -19,16 +19,16 @@
 
 | # | 项目 | ⭐ | 语言 | 对标 |
 | ---: | --- | ---: | --- | --- |
-| 1 | [`morluto/rea`](https://github.com/morluto/rea) | 503.1k | TypeScript | 通用逆向框架 (REA) |
+| 1 | [`morluto/rea`](https://github.com/morluto/rea) | 504.1k | TypeScript | 通用逆向框架 (REA) |
 | 2 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | 396.4k | TypeScript | Claude Code / AI Gateway |
-| 3 | [`storytold/photocraft`](https://github.com/storytold/photocraft) | 85.0k | Rust | Adobe Photoshop |
-| 4 | [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | 23.8k | Rust | Adobe Acrobat |
-| 5 | [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | 20.0k | Rust | Adobe Premiere Pro |
-| 6 | [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | 19.4k | Rust | Microsoft Word |
+| 3 | [`storytold/photocraft`](https://github.com/storytold/photocraft) | 85.1k | Rust | Adobe Photoshop |
+| 4 | [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | 23.9k | Rust | Adobe Acrobat |
+| 5 | [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | 20.1k | Rust | Adobe Premiere Pro |
+| 6 | [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | 19.5k | Rust | Microsoft Word |
 | 7 | [`storytold/lightcraft`](https://github.com/storytold/lightcraft) | 17.1k | Rust | Adobe Lightroom |
 | 8 | [`mrexodia/ida-pro-mcp`](https://github.com/mrexodia/ida-pro-mcp) | 13.8k | Python | IDA Pro + AI MCP |
 | 9 | [`storytold/vectorcraft`](https://github.com/storytold/vectorcraft) | 12.6k | Rust | Adobe Illustrator |
-| 10 | [`Jakeschincariol/replica-skill`](https://github.com/Jakeschincariol/replica-skill) | 12.5k | Python | 任意应用 clean-room 克隆 |
+| 10 | [`Jakeschincariol/replica-skill`](https://github.com/Jakeschincariol/replica-skill) | 12.6k | Python | 任意应用 clean-room 克隆 |
 
 ## 📚 分类索引
 
@@ -49,16 +49,16 @@
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [`storytold/photocraft`](https://github.com/storytold/photocraft) | Adobe Photoshop | PhotoCraft: An open-source photo editor written from scratch in pure Rust | 85.0k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | Adobe Acrobat | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust | 23.8k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | Adobe Premiere Pro | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust | 20.0k | Rust | Apache-2.0 | 2026-12-17 |
-| [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | Microsoft Word | WordCraft: an open-source, clean-room word processor in pure Rust | 19.4k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/lightcraft`](https://github.com/storytold/lightcraft) | Adobe Lightroom | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust | 17.1k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/vectorcraft`](https://github.com/storytold/vectorcraft) | Adobe Illustrator | VectorCraft: An open-source vector art tool written from scratch in pure Rust | 12.6k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/effectcraft`](https://github.com/storytold/effectcraft) | Adobe After Effects | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust | 9.9k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/designcraft`](https://github.com/storytold/designcraft) | Adobe InDesign | DesignCraft: An open-source page and layout design editor written from scratch in pure Rust | 5.6k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/deckcraft`](https://github.com/storytold/deckcraft) | Microsoft PowerPoint | DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps. | 5.2k | Rust | Apache-2.0 | 2026-12-18 |
-| [`storytold/soundcraft`](https://github.com/storytold/soundcraft) | Avid Pro Tools | SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust | 4.8k | Rust | Apache-2.0 | 2026-12-18 |
+| [`storytold/photocraft`](https://github.com/storytold/photocraft) | Adobe Photoshop | PhotoCraft: An open-source photo editor written from scratch in pure Rust | 85.1k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/pdfcraft`](https://github.com/storytold/pdfcraft) | Adobe Acrobat | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust | 23.9k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/filmcraft`](https://github.com/storytold/filmcraft) | Adobe Premiere Pro | FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust | 20.1k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/wordcraft`](https://github.com/storytold/wordcraft) | Microsoft Word | WordCraft: an open-source, clean-room word processor in pure Rust | 19.5k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/lightcraft`](https://github.com/storytold/lightcraft) | Adobe Lightroom | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust | 17.1k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/vectorcraft`](https://github.com/storytold/vectorcraft) | Adobe Illustrator | VectorCraft: An open-source vector art tool written from scratch in pure Rust | 12.6k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/effectcraft`](https://github.com/storytold/effectcraft) | Adobe After Effects | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust | 10.0k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/designcraft`](https://github.com/storytold/designcraft) | Adobe InDesign | DesignCraft: An open-source page and layout design editor written from scratch in pure Rust | 5.6k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/deckcraft`](https://github.com/storytold/deckcraft) | Microsoft PowerPoint | DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps. | 5.2k | Rust | Apache-2.0 | 2026-12-19 |
+| [`storytold/soundcraft`](https://github.com/storytold/soundcraft) | Avid Pro Tools | SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust | 4.8k | Rust | Apache-2.0 | 2026-12-19 |
 
 <a id="category-agent"></a>
 
@@ -70,9 +70,9 @@
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | Claude Code / AI Gateway | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 396.4k | TypeScript | MIT | 2026-12-18 |
+| [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | Claude Code / AI Gateway | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 396.4k | TypeScript | MIT | 2026-12-19 |
 | [`alejandrobalderas/claude-code-from-source`](https://github.com/alejandrobalderas/claude-code-from-source) | Claude Code 架构逆向 | Architecture, patterns &amp; internals of Anthropic's AI coding agent — reverse-engineered from source maps | 3.0k | TypeScript | - | 2026-04-04 |
-| [`Enderfga/claw-orchestrator`](https://github.com/Enderfga/claw-orchestrator) | Claude Code / 多 Agent 编排 | Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write… | 670 | TypeScript | MIT | 2026-12-17 |
+| [`Enderfga/claw-orchestrator`](https://github.com/Enderfga/claw-orchestrator) | Claude Code / 多 Agent 编排 | Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write… | 672 | TypeScript | MIT | 2026-12-17 |
 
 <a id="category-re-tooling"></a>
 
@@ -86,16 +86,16 @@
 | --- | --- | --- | ---: | --- | --- | --- |
 | [`mrexodia/ida-pro-mcp`](https://github.com/mrexodia/ida-pro-mcp) | IDA Pro + AI MCP | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | 13.8k | Python | MIT | 2026-12-02 |
 | [`bethington/ghidra-mcp`](https://github.com/bethington/ghidra-mcp) | Ghidra + AI MCP | Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcem… | 6.5k | Java | Apache-2.0 | 2026-12-18 |
-| [`sai2fast/zword`](https://github.com/sai2fast/zword) | AI 辅助逆向工程 | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | 3.2k | Rust | Apache-2.0 | 2026-12-16 |
+| [`sai2fast/zword`](https://github.com/sai2fast/zword) | AI 辅助逆向工程 | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | 3.3k | Rust | Apache-2.0 | 2026-12-16 |
 | [`vmoranv/jshookmcp`](https://github.com/vmoranv/jshookmcp) | AI 辅助逆向工程 | A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server. | 2.2k | TypeScript | AGPL-3.0 | 2026-12-18 |
 | [`LING71671/open-reverselab`](https://github.com/LING71671/open-reverselab) | AI 辅助逆向工程 | Open-source AI reverse-engineering workspace with a desktop app, red / blue / both analysis, parallel Goals, a security knowledge base, and… | 1.4k | Python | Apache-2.0 | 2026-12-16 |
 | [`lkimuk/ReArk`](https://github.com/lkimuk/ReArk) | AI 辅助逆向工程 | An intelligent reverse engineering and AI-assisted analysis tool for HarmonyOS NEXT (HAP/APP/ABC), Android (APK/AAB), iOS (IPA), and native… | 1.1k | C++ | Apache-2.0 | 2026-12-08 |
-| [`symgraph/IDAssist`](https://github.com/symgraph/IDAssist) | AI 辅助逆向工程 | AI-Powered Reverse Engineering Plugin for IDA Pro | 919 | Python | MIT | 2026-12-04 |
+| [`symgraph/IDAssist`](https://github.com/symgraph/IDAssist) | AI 辅助逆向工程 | AI-Powered Reverse Engineering Plugin for IDA Pro | 920 | Python | MIT | 2026-12-04 |
 | [`weirdmachine64/GhidraGPT`](https://github.com/weirdmachine64/GhidraGPT) | AI 辅助逆向工程 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | 859 | Java | Apache-2.0 | 2026-07-22 |
-| [`index-login/MobileRE-Skill`](https://github.com/index-login/MobileRE-Skill) | AI 辅助逆向工程 | AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering. | 316 | JavaScript | MIT | 2026-11-08 |
+| [`index-login/MobileRE-Skill`](https://github.com/index-login/MobileRE-Skill) | AI 辅助逆向工程 | AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering. | 317 | JavaScript | MIT | 2026-11-08 |
 | [`akiselev/ghidra-cli`](https://github.com/akiselev/ghidra-cli) | AI 辅助逆向工程 | Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and structured JSON output for AI agents like… | 280 | Rust | GPL-3.0 | 2026-10-18 |
-| [`haiou-666/Haiou-workshop`](https://github.com/haiou-666/Haiou-workshop) | AI 辅助逆向工程 | 海鸥工坊（Haiou Workshop）｜面向逆向工程、授权渗透测试与安全研发的 AI 专业工作台。内置rea逆向流程，融合 Codex、Claude Code 与 DeepSeek Harness，整合专业技能库、REA 分析能力及按需工具链，辅助开展二进制分析、Web/AP… | 260 | - | MIT | 2026-10-25 |
-| [`sjkim1127/Reversecore_MCP`](https://github.com/sjkim1127/Reversecore_MCP) | AI 辅助逆向工程 | A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware analysis, forensics, vulnerability re… | 229 | Python | MIT | 2026-12-15 |
+| [`haiou-666/Haiou-workshop`](https://github.com/haiou-666/Haiou-workshop) | AI 辅助逆向工程 | 海鸥工坊（Haiou Workshop）｜面向逆向工程、授权渗透测试与安全研发的 AI 专业工作台。内置rea逆向流程，融合 Codex、Claude Code 与 DeepSeek Harness，整合专业技能库、REA 分析能力及按需工具链，辅助开展二进制分析、Web/AP… | 259 | - | MIT | 2026-10-25 |
+| [`sjkim1127/Reversecore_MCP`](https://github.com/sjkim1127/Reversecore_MCP) | AI 辅助逆向工程 | A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware analysis, forensics, vulnerability re… | 230 | Python | MIT | 2026-12-15 |
 
 <a id="category-replication"></a>
 
@@ -107,8 +107,8 @@
 
 | 项目 | 对标 | 简介 | ⭐ | 语言 | License | 最近代码推送 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [`morluto/rea`](https://github.com/morluto/rea) | 通用逆向框架 (REA) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https:/… | 503.1k | TypeScript | MIT | 2026-12-18 |
-| [`Jakeschincariol/replica-skill`](https://github.com/Jakeschincariol/replica-skill) | 任意应用 clean-room 克隆 | Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. | 12.5k | Python | MIT | 2026-10-03 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 通用逆向框架 (REA) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https:/… | 504.1k | TypeScript | MIT | 2026-12-19 |
+| [`Jakeschincariol/replica-skill`](https://github.com/Jakeschincariol/replica-skill) | 任意应用 clean-room 克隆 | Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. | 12.6k | Python | MIT | 2026-10-03 |
 | [`kalil0321/reverse-api-engineer`](https://github.com/kalil0321/reverse-api-engineer) | 网站逆向成 API | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 5.9k | Python | MIT | 2026-12-14 |
 | [`Integuru-AI/Integuru`](https://github.com/Integuru-AI/Integuru) | 逆向构建任意 API 集成 | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | 4.8k | Python | AGPL-3.0 | 2026-06-24 |
 
@@ -127,8 +127,8 @@
 | [`0x676e67/ninja`](https://github.com/0x676e67/ninja) · 已归档 | ChatGPT 代理 | Reverse engineered ChatGPT proxy | 1.7k | Rust | GPL-3.0 | 2025-06-01 |
 | [`sums001/Windows-Copilot-API`](https://github.com/sums001/Windows-Copilot-API) | Windows Copilot | An unofficial, OpenAI-compatible REST wrapper for the Windows Copilot interface, for experimentation and research. Access to GPT-4 and GPT-… | 1.3k | Python | MIT | 2026-10-30 |
 | [`xllm-go/bypass`](https://github.com/xllm-go/bypass) | 闭源 AI API | 集成了openai-api、coze、deepseek、cursor、windsurf、qodo、blackbox、you、grok、bing 绘画 多款AI的聊天逆向接口适配到 OpenAI API 标准接口服务端。 | 1.3k | Go | GPL-3.0 | 2026-06-24 |
-| [`RockChinQ/free-one-api`](https://github.com/RockChinQ/free-one-api) | 闭源 AI API | LLM 逆向工程接口管理 &#124; 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 &#124;&#124; ChatGPT reverse engineering API mana… | 969 | Rust | AGPL-3.0 | 2026-11-21 |
-| [`ntthanh2603/gemini-web-to-api`](https://github.com/ntthanh2603/gemini-web-to-api) | 闭源 AI API | ✨Reverse-engineered API for Gemini web app. It can be used as a genuine API key from OpenAI, Gemini, and Claude. | 740 | Go | MIT | 2026-12-16 |
+| [`RockChinQ/free-one-api`](https://github.com/RockChinQ/free-one-api) | 闭源 AI API | LLM 逆向工程接口管理 &#124; 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 &#124;&#124; ChatGPT reverse engineering API mana… | 971 | Rust | AGPL-3.0 | 2026-11-21 |
+| [`ntthanh2603/gemini-web-to-api`](https://github.com/ntthanh2603/gemini-web-to-api) | 闭源 AI API | ✨Reverse-engineered API for Gemini web app. It can be used as a genuine API key from OpenAI, Gemini, and Claude. | 741 | Go | MIT | 2026-12-16 |
 | [`juzeon/poe-openai-proxy`](https://github.com/juzeon/poe-openai-proxy) | 闭源 AI API | A wrapper that lets you use the reverse-engineered Python library poe-api library as if it was the OpenAI API for ChatGPT. You can connect… | 452 | Go | GPL-3.0 | 2025-06-07 |
 | [`PawanOsman/GoogleBard`](https://github.com/PawanOsman/GoogleBard) | 闭源 AI API | GoogleBard - A reverse engineered API for Google Bard chatbot for NodeJS | 415 | TypeScript | MIT | 2024-01-11 |
 | [`Strvm/meta-ai-api`](https://github.com/Strvm/meta-ai-api) | Meta AI | Llama 3 API 70B &amp; 405B (MetaAI Reverse Engineered) | 410 | Python | - | 2024-11-12 |

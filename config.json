@@ -253,6 +253,11 @@
       "full_name": "sai2fast/zword",
       "category": "re-tooling",
       "target": "AI 辅助逆向工程"
+    },
+    {
+      "full_name": "basketikun/chatgpt2api",
+      "category": "api-reverse",
+      "target": "闭源 AI API"
     }
   ],
   "settings": {
